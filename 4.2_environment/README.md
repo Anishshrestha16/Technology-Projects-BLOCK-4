@@ -81,13 +81,23 @@ Google’s physical (location-based) electricity footprint and freshwater coolin
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1.Google. 2024 Environmental Report (FY2023 data). https://sustainability.google/reports/google-2024-environmental-report/
+
 2.Google. Data Centers: Water Stewardship & Facility Metrics.https://www.google.com/about/datacenters/efficiency/
+
 3.International Energy Agency (IEA). Electricity 2024: Analysis and Forecast to 2026 (Data Centres and Data Transmission Networks).https://www.iea.org/reports/electricity-2024
+
 4.Google Cloud. Carbon Footprint Reporting Documentation.https://cloud.google.com/carbon-footprint/docs
+
 5.Mytton, D. Data centre water consumption (npj Clean Water).https://www.nature.com/articles/s41545-021-00101-w
+
 6.Netflix. 2025 Environmental, Social & Governance (ESG) Report (June 2026).https://s22.q4cdn.com/959853165/files/doc_downloads/2026/6/2025-Netflix-Environmental-Social-Governance-Report.pdf
+
 7. Netflix. Sustainability — Reaching Our Climate Targets.https://about.netflix.com/sustainability
-8.
+
+8.Amazon Web Services (AWS). Integrate AWS carbon and water data into your ESG reporting (September 2026).https://aws.amazon.com/blogs/infrastructure-sustainability/integrate-aws-carbon-and-water-data-into-your-esg-reporting/
+
+9.Amazon Sustainability. Water Stewardship & Data Center WUE Metrics.https://sustainability.aboutamazon.com/natural-resources/water
+
 > **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
 ---
