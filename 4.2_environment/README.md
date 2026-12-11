@@ -28,9 +28,9 @@ Google’s physical (location-based) electricity footprint and freshwater coolin
 
 - Location-based vs. market-based Scope 2: Google reports both accounting methods in its annual greenhouse gas inventory; while market-based Scope 2 emissions are substantially reduced through contractual renewable energy purchases, location-based Scope 2 emissions continue to scale alongside physical electricity demand in regional grids.
 
--Clean-power strategy (24/7 CFE): Rather than relying solely on annual renewable matching, Google targets 24/7 Carbon-Free Energy (CFE) on every grid where it operates by 2030, achieving an average global hourly CFE match of roughly 64% across its data centres in FY2023 (with several European and North American regions exceeding 85–90%).
+- Clean-power strategy (24/7 CFE): Rather than relying solely on annual renewable matching, Google targets 24/7 Carbon-Free Energy (CFE) on every grid where it operates by 2030, achieving an average global hourly CFE match of roughly 64% across its data centres in FY2023 (with several European and North American regions exceeding 85–90%).
 
--Water consumption & WUE: Google reports facility-level water withdrawal, discharge, and consumption, alongside fleet-wide Water Usage Effectiveness (WUE)—averaging approximately 1.1 litres per kWh of IT equipment energy in FY2023—and commits to replenishing 120% of the freshwater volume it consumes on average across its offices and data centres by 2030.
+- Water consumption & WUE: Google reports facility-level water withdrawal, discharge, and consumption, alongside fleet-wide Water Usage Effectiveness (WUE)—averaging approximately 1.1 litres per kWh of IT equipment energy in FY2023—and commits to replenishing 120% of the freshwater volume it consumes on average across its offices and data centres by 2030.
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
@@ -44,7 +44,7 @@ Google’s physical (location-based) electricity footprint and freshwater coolin
 
 -Siting and operating hyperscale data centres involves a persistent trade-off between latency, grid carbon intensity, and water stress. Placing compute close to dense population centres minimizes network latency for interactive services, but those metropolitan grids often rely heavily on natural gas or coal peaking plants, inflating LB emissions [3]. Conversely, shifting workloads to cleaner, wind- or hydro-rich regions can increase round-trip latency and strain transmission capacity. Cooling design introduces an acute energy–water trade-off: evaporative cooling towers significantly reduce Power Usage Effectiveness (PUE) and electricity demand compared to dry air-cooled chillers, yet they consume large volumes of potable or reclaimed freshwater and can trigger peak-day water spikes during summer heatwaves in water-stressed basins such as the U.S. Southwest or parts of Southern Europe.
 
-## 3) Case B — Digital platform: <Platform name>
+## 3) Case B — Digital platform: <Netflix>
 
 ### 3.1 What’s public (policies, metrics)
 *Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
@@ -85,7 +85,9 @@ Google’s physical (location-based) electricity footprint and freshwater coolin
 3.International Energy Agency (IEA). Electricity 2024: Analysis and Forecast to 2026 (Data Centres and Data Transmission Networks).https://www.iea.org/reports/electricity-2024
 4.Google Cloud. Carbon Footprint Reporting Documentation.https://cloud.google.com/carbon-footprint/docs
 5.Mytton, D. Data centre water consumption (npj Clean Water).https://www.nature.com/articles/s41545-021-00101-w
-
+6.Netflix. 2025 Environmental, Social & Governance (ESG) Report (June 2026).https://s22.q4cdn.com/959853165/files/doc_downloads/2026/6/2025-Netflix-Environmental-Social-Governance-Report.pdf
+7. Netflix. Sustainability — Reaching Our Climate Targets.https://about.netflix.com/sustainability
+8.
 > **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
 ---
